@@ -1,0 +1,7 @@
+D:\项目\寒假集训\后端开发软件\project\TrackPlatformBackend\obj\Debug\net9.0\TrackPlatformBackend.csproj.AssemblyReference.cache
+D:\项目\寒假集训\后端开发软件\project\TrackPlatformBackend\obj\Debug\net9.0\TrackPlatformBackend.GeneratedMSBuildEditorConfig.editorconfig
+D:\项目\寒假集训\后端开发软件\project\TrackPlatformBackend\obj\Debug\net9.0\TrackPlatformBackend.AssemblyInfoInputs.cache
+D:\项目\寒假集训\后端开发软件\project\TrackPlatformBackend\obj\Debug\net9.0\TrackPlatformBackend.AssemblyInfo.cs
+D:\项目\寒假集训\后端开发软件\project\TrackPlatformBackend\obj\Debug\net9.0\TrackPlatformBackend.csproj.CoreCompileInputs.cache
+D:\项目\寒假集训\后端开发软件\project\TrackPlatformBackend\obj\Debug\net9.0\TrackPlatformBackend.MvcApplicationPartsAssemblyInfo.cs
+D:\项目\寒假集训\后端开发软件\project\TrackPlatformBackend\obj\Debug\net9.0\TrackPlatformBackend.MvcApplicationPartsAssemblyInfo.cache
